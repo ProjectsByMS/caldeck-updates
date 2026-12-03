@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>CalDeck</title>
+    <item>
+      <title>CalDeck 1.4.3 (162)</title>
+      <pubDate>Thu, 03 Dec 2026 13:07:48 GMT</pubDate>
+      <sparkle:version>162</sparkle:version>
+      <sparkle:shortVersionString>1.4.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description xml:lang="da"><![CDATA[<p>CalDeck 1.4.3</p><ul><li>Mange aftaler på samme tid er lettere at læse: aftaler, der begynder næsten samtidig, står side om side, og titlen på en aftale bliver ikke dækket lige efter, den er begyndt</li><li>Hold musen over en smal aftale for at se den i hele dagens bredde</li><li>Flyttes en aftale til en kalender på en anden konto, bliver den ikke længere liggende i den gamle kalender</li><li>Du får besked, hvis ændringer i en aftale ikke kunne gemmes</li><li>Invitationer gennem Microsoft beholder den titel og det tidspunkt, du lige har gemt</li></ul>]]></description>
+      <description xml:lang="en"><![CDATA[<p>CalDeck 1.4.3</p><ul><li>Busy hours are easier to read: events that start at almost the same time stand side by side, and an event’s title isn’t covered right after it starts</li><li>Hover over a narrow event to see it across the whole day</li><li>Moving an event to a calendar in another account no longer leaves it behind in the old calendar</li><li>You’re told when changes to an event couldn’t be saved</li><li>Invitations through Microsoft keep the title and time you just saved</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/ProjectsByMS/caldeck-updates/main/CalDeck-1.4.3-build162.zip" length="7320526" type="application/octet-stream" sparkle:edSignature="POJxI+vZruOwbIFzn+tHdRaA1vi7Tesp8ltZIm/XPo6723IfG8pwdXXZ1P2sR82nvoNH3hPFpy18HvPOFGPRBA=="/>
+    </item>
+  </channel>
+</rss>
