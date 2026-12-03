@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>CalDeck</title>
+    <item>
+      <title>CalDeck 1.4.3 DEV 161 (161)</title>
+      <pubDate>Thu, 03 Dec 2026 13:06:09 GMT</pubDate>
+      <sparkle:version>161</sparkle:version>
+      <sparkle:shortVersionString>1.4.3 DEV 161</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Release notes for 1.4.3</p>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/ProjectsByMS/caldeck-updates/beta/CalDeck-1.4.3-build161.zip" length="7320492" type="application/octet-stream" sparkle:edSignature="nhskEbuU7Js8ao6sGDoBR2GwCUKGHXFxRyg13D01Qs1GNGIkrHxOQqDjJl64HYI1omdCZkpJKEn605LY61QfBw=="/>
+    </item>
+  </channel>
+</rss>
