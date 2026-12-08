@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>CalDeck</title>
+    <item>
+      <title>CalDeck 1.4.4 DEV 173 (173)</title>
+      <pubDate>Tue, 08 Dec 2026 09:52:17 GMT</pubDate>
+      <sparkle:version>173</sparkle:version>
+      <sparkle:shortVersionString>1.4.4 DEV 173</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Show invitations awaiting my reply</p><ul><li>Find me among attendees by the account&#x27;s address when Exchange doesn&#x27;t</li><li>flag the current user, treat an unknown reply as awaiting, and show a</li><li>question-mark badge on the event block.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/ProjectsByMS/caldeck-updates/beta/CalDeck-1.4.4-build173.zip" length="7423001" type="application/octet-stream" sparkle:edSignature="pgVxrexnEhtF7kDZiklUbO18tabOzw45e/ljLHjVUR2oHkgfDRZ5M8tcsyEjYq15fIILp2YYB52JtyfMALprCQ=="/>
+    </item>
+  </channel>
+</rss>
