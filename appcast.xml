@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>CalDeck</title>
+    <item>
+      <title>CalDeck 1.4.5 (176)</title>
+      <pubDate>Tue, 15 Dec 2026 08:39:47 GMT</pubDate>
+      <sparkle:version>176</sparkle:version>
+      <sparkle:shortVersionString>1.4.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description xml:lang="da"><![CDATA[<p>CalDeck 1.4.5</p><ul><li>Noter: Retur giver nu en ny linje, feltet vokser med teksten, og links i noter kan klikkes</li><li>Invitationer, du ikke har svaret på, får et tydeligt ?-mærke i kalenderen</li><li>Morgenoverblikket kan vises som et vindue i 1 minut, 5 minutter eller til du lukker det (Indstillinger › Vis som), og det venter, til Mac&#x27;en er låst op</li><li>Ny i Hjælp-menuen: CalDeck-hjælp (⌘?) åbner hjælpecentret</li><li>Når du tilføjer gæster via Apple Kalender, lukkes Kalender igen bagefter, hvis CalDeck åbnede den</li></ul>]]></description>
+      <description xml:lang="en"><![CDATA[<p>CalDeck 1.4.5</p><ul><li>Notes: Return now adds a new line, the field grows with the text, and links in notes can be clicked</li><li>Invitations you haven&#x27;t answered get a clear ? badge in the calendar</li><li>The morning overview can be shown as a window for 1 minute, 5 minutes or until you close it (Settings › Show as), and it waits until the Mac is unlocked</li><li>New in the Help menu: CalDeck Help (⌘?) opens the help centre</li><li>When you add guests via Apple Calendar, Calendar is closed again afterwards if CalDeck opened it</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/ProjectsByMS/caldeck-updates/main/CalDeck-1.4.5-build176.zip" length="7449879" type="application/octet-stream" sparkle:edSignature="UtVZ8XANxBZ/JxlUkQ45T+6FDg7pCD/E/1ygnFBy3hHplC9zDDWhZrxbGyQ0JFriv1y3TyFMfM2X+bRJut3jBQ=="/>
+    </item>
+  </channel>
+</rss>
