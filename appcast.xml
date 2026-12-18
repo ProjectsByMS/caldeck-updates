@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>CalDeck</title>
+    <item>
+      <title>CalDeck 1.4.5 DEV 179 (179)</title>
+      <pubDate>Fri, 18 Dec 2026 08:24:49 GMT</pubDate>
+      <sparkle:version>179</sparkle:version>
+      <sparkle:shortVersionString>1.4.5 DEV 179</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>CI: a full artifact store no longer stops the build; keep artifacts 5 days</p>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/ProjectsByMS/caldeck-updates/beta/CalDeck-1.4.5-build179.zip" length="7510250" type="application/octet-stream" sparkle:edSignature="Daozo2YrDVZL3Mso+PO/4enfLVmrR+M0XFbohJAlVLuPk79mXnGkglFWcRcTqTwMi/lgcIhdrbsYdtMWWJ4HDw=="/>
+    </item>
+  </channel>
+</rss>
