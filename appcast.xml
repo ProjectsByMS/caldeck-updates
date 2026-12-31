@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>CalDeck</title>
+    <item>
+      <title>CalDeck 1.4.5 DEV 181 (181)</title>
+      <pubDate>Thu, 31 Dec 2026 11:25:45 GMT</pubDate>
+      <sparkle:version>181</sparkle:version>
+      <sparkle:shortVersionString>1.4.5 DEV 181</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Test builds turn Christmas and New Year off after the season too</p><ul><li>Test builds can still switch them on any day for testing, but that now</li><li>lasts only for the rest of the day; otherwise the real season applies.</li></ul>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/ProjectsByMS/caldeck-updates/beta/CalDeck-1.4.5-build181.zip" length="7525676" type="application/octet-stream" sparkle:edSignature="T8dca/Qa+LCvy0O2DoYcW5eXOGVb7ARHgFt2/jGMu3shn1DuiqvO4hjPrca8x22utLwR5HlHKN0K8UiYIVBVCg=="/>
+    </item>
+  </channel>
+</rss>
